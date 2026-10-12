@@ -1,181 +1,1575 @@
-<!DOCTYPE html>
-<html>
-<head>
-<meta charset="UTF-8"/>
-<title>01</title>
-<meta name="generator" content="Docling HTML Serializer"/>
-<style>
-    html {
-        background-color: #f5f5f5;
-        font-family: Arial, sans-serif;
-        line-height: 1.6;
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.10.0",
+  "name": "01",
+  "origin": {
+    "mimetype": "application/pdf",
+    "binary_hash": 10506114109277937217,
+    "filename": "01.pdf"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "$ref": "#/texts/0"
+      },
+      {
+        "$ref": "#/texts/1"
+      },
+      {
+        "$ref": "#/texts/2"
+      },
+      {
+        "$ref": "#/texts/3"
+      },
+      {
+        "$ref": "#/texts/4"
+      },
+      {
+        "$ref": "#/texts/5"
+      },
+      {
+        "$ref": "#/tables/0"
+      },
+      {
+        "$ref": "#/texts/8"
+      }
+    ],
+    "content_layer": "body",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 65.7973,
+            "t": 831.8858,
+            "r": 146.80610000000004,
+            "b": 824.693081632653,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            18
+          ]
+        }
+      ],
+      "orig": "Strategy & Company",
+      "text": "Strategy & Company"
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 218.7333,
+            "t": 831.8858,
+            "r": 248.9813,
+            "b": 824.693081632653,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            7
+          ]
+        }
+      ],
+      "orig": "Finance",
+      "text": "Finance"
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 353.6053,
+            "t": 831.8858,
+            "r": 369.23329999999993,
+            "b": 824.693081632653,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            3
+          ]
+        }
+      ],
+      "orig": "ESG",
+      "text": "ESG"
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 470.5093,
+            "t": 831.8858,
+            "r": 507.4373,
+            "b": 824.693081632653,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            8
+          ]
+        }
+      ],
+      "orig": "Appendix",
+      "text": "Appendix"
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 42.5197,
+            "t": 770.5915,
+            "r": 126.2473,
+            "b": 759.7758265306122,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "Key figures",
+      "text": "Key figures",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 42.5197,
+            "t": 754.5955,
+            "r": 311.3233000000001,
+            "b": 743.7798265306122,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            36
+          ]
+        }
+      ],
+      "orig": "Climate change and energy efficiency",
+      "text": "Climate change and energy efficiency",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "$ref": "#/tables/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "footnote",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 42.5197,
+            "t": 87.39019999999994,
+            "r": 550.4791000000005,
+            "b": 73.98436326530611,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            306
+          ]
+        }
+      ],
+      "orig": "\u00b9 \u0007Figures refer to the Ingolstadt, M\u00fcnchsm\u00fcnster, Neustadt proving ground, Neuburg an der Donau driving experience center, Neckarsulm, Brussels (partially), Gy\u0151r, San Jos\u00e9 Chiapa, Sant'Agata Bolognese (Lamborghini), Bologna (Ducati), Map Yang Phon (Ducati) and Crewe (Bentley) (included since 2024) sites.",
+      "text": "\u00b9 \u0007Figures refer to the Ingolstadt, M\u00fcnchsm\u00fcnster, Neustadt proving ground, Neuburg an der Donau driving experience center, Neckarsulm, Brussels (partially), Gy\u0151r, San Jos\u00e9 Chiapa, Sant'Agata Bolognese (Lamborghini), Bologna (Ducati), Map Yang Phon (Ducati) and Crewe (Bentley) (included since 2024) sites."
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "$ref": "#/tables/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "footnote",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 42.5197,
+            "t": 68.55619999999999,
+            "r": 521.1577000000003,
+            "b": 55.15036326530617,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            259
+          ]
+        }
+      ],
+      "orig": "\u00b2 \u0007Figures refer to the Ingolstadt, M\u00fcnchsm\u00fcnster, Neustadt proving ground, Neuburg an der Donau driving experience center, Neckarsulm, Brussels, Gy\u0151r, San Jos\u00e9 Chiapa, Sant'Agata Bolognese (Lamborghini), Bologna (Ducati) and Amphur Pluakdaeng (Ducati) sites.",
+      "text": "\u00b2 \u0007Figures refer to the Ingolstadt, M\u00fcnchsm\u00fcnster, Neustadt proving ground, Neuburg an der Donau driving experience center, Neckarsulm, Brussels, Gy\u0151r, San Jos\u00e9 Chiapa, Sant'Agata Bolognese (Lamborghini), Bologna (Ducati) and Amphur Pluakdaeng (Ducati) sites."
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 260.6452,
+            "t": 16.49649999999997,
+            "r": 334.6346999999999,
+            "b": 10.638010204081638,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "76 Audi Report 2024",
+      "text": "76 Audi Report 2024"
     }
-    body {
-        max-width: 800px;
-        margin: 0 auto;
-        padding: 2rem;
-        background-color: white;
-        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  ],
+  "pictures": [],
+  "tables": [
+    {
+      "self_ref": "#/tables/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/6"
+        },
+        {
+          "$ref": "#/texts/7"
+        }
+      ],
+      "content_layer": "body",
+      "label": "table",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 41.07127844269004,
+            "t": 726.9986089373881,
+            "r": 554.3353762481485,
+            "b": 584.0484755378777,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [
+        {
+          "$ref": "#/texts/6"
+        },
+        {
+          "$ref": "#/texts/7"
+        }
+      ],
+      "data": {
+        "table_cells": [
+          {
+            "bbox": {
+              "l": 42.5197,
+              "t": 120.79680000000008,
+              "r": 74.1394,
+              "b": 128.90855510204085,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Energy",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 329.3497,
+              "t": 120.79680000000008,
+              "r": 348.9427,
+              "b": 128.90855510204085,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "Unit",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 388.3897,
+              "t": 120.79680000000008,
+              "r": 417.5407000000001,
+              "b": 128.90855510204085,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "2024\u00b9",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 456.8707,
+              "t": 120.79680000000008,
+              "r": 486.02170000000007,
+              "b": 128.90855510204085,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "2023\u00b2",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 527.8627,
+              "t": 120.79680000000008,
+              "r": 552.9187000000001,
+              "b": 128.90855510204085,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 0,
+            "end_row_offset_idx": 1,
+            "start_col_offset_idx": 4,
+            "end_col_offset_idx": 5,
+            "text": "2022",
+            "column_header": true,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 42.5197,
+              "t": 144.26880000000006,
+              "r": 272.2320999999999,
+              "b": 173.9606081632652,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Reduction in energy consumption as a direct consequence of energy-saving and energy-efficiency initiatives",
+            "column_header": false,
+            "row_header": true,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 325.2187,
+              "t": 165.86879999999996,
+              "r": 348.94270000000006,
+              "b": 173.9606081632652,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "MWh",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 384.7447,
+              "t": 165.86879999999996,
+              "r": 417.54970000000003,
+              "b": 173.9606081632652,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "88,261",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 453.2257,
+              "t": 165.86879999999996,
+              "r": 486.0307,
+              "b": 173.9606081632652,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "81,858",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 546.7357000000001,
+              "t": 165.86879999999996,
+              "r": 551.5057,
+              "b": 173.9606081632652,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 1,
+            "end_row_offset_idx": 2,
+            "start_col_offset_idx": 4,
+            "end_col_offset_idx": 5,
+            "text": "-",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 48.18970000000007,
+              "t": 184.04879999999991,
+              "r": 92.29150000000008,
+              "b": 192.14060816326514,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Electricity",
+            "column_header": false,
+            "row_header": true,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 325.21870000000007,
+              "t": 185.42579999999987,
+              "r": 348.94270000000006,
+              "b": 193.5176081632651,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "MWh",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 384.7447000000001,
+              "t": 185.42579999999987,
+              "r": 417.5497000000001,
+              "b": 193.5176081632651,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "43,207",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 453.2257000000001,
+              "t": 185.42579999999987,
+              "r": 486.0307000000001,
+              "b": 193.5176081632651,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "34,046",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 546.7357000000001,
+              "t": 185.42579999999987,
+              "r": 551.5057,
+              "b": 193.5176081632651,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 2,
+            "end_row_offset_idx": 3,
+            "start_col_offset_idx": 4,
+            "end_col_offset_idx": 5,
+            "text": "-",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 48.18970000000007,
+              "t": 203.60579999999982,
+              "r": 69.31270000000006,
+              "b": 211.69760816326504,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 3,
+            "end_row_offset_idx": 4,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Heat",
+            "column_header": false,
+            "row_header": true,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 325.21870000000007,
+              "t": 204.98279999999977,
+              "r": 348.94270000000006,
+              "b": 213.074608163265,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 3,
+            "end_row_offset_idx": 4,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "MWh",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 384.7447000000001,
+              "t": 204.98279999999977,
+              "r": 417.5497000000001,
+              "b": 213.074608163265,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 3,
+            "end_row_offset_idx": 4,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "18,780",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 453.2257000000001,
+              "t": 204.98279999999977,
+              "r": 486.0307000000001,
+              "b": 213.074608163265,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 3,
+            "end_row_offset_idx": 4,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "13,287",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 546.7357000000001,
+              "t": 204.98279999999977,
+              "r": 551.5057,
+              "b": 213.074608163265,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 3,
+            "end_row_offset_idx": 4,
+            "start_col_offset_idx": 4,
+            "end_col_offset_idx": 5,
+            "text": "-",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 48.18970000000007,
+              "t": 223.16279999999972,
+              "r": 99.60310000000008,
+              "b": 231.25460816326495,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 4,
+            "end_row_offset_idx": 5,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Natural gas",
+            "column_header": false,
+            "row_header": true,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 325.21870000000007,
+              "t": 224.53979999999967,
+              "r": 348.94270000000006,
+              "b": 232.6316081632649,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 4,
+            "end_row_offset_idx": 5,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "MWh",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 384.7447000000001,
+              "t": 224.53979999999967,
+              "r": 417.5497000000001,
+              "b": 232.6316081632649,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 4,
+            "end_row_offset_idx": 5,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "26,274",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 453.2257000000001,
+              "t": 224.53979999999967,
+              "r": 486.0307000000001,
+              "b": 232.6316081632649,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 4,
+            "end_row_offset_idx": 5,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "34,248",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 546.7357000000001,
+              "t": 224.53979999999967,
+              "r": 551.5057,
+              "b": 232.6316081632649,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 4,
+            "end_row_offset_idx": 5,
+            "start_col_offset_idx": 4,
+            "end_col_offset_idx": 5,
+            "text": "-",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 48.18970000000007,
+              "t": 242.71979999999962,
+              "r": 60.43870000000007,
+              "b": 250.81160816326485,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 5,
+            "end_row_offset_idx": 6,
+            "start_col_offset_idx": 0,
+            "end_col_offset_idx": 1,
+            "text": "Oil",
+            "column_header": false,
+            "row_header": true,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 325.21870000000007,
+              "t": 244.09679999999958,
+              "r": 348.94270000000006,
+              "b": 252.1886081632648,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 5,
+            "end_row_offset_idx": 6,
+            "start_col_offset_idx": 1,
+            "end_col_offset_idx": 2,
+            "text": "MWh",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 411.5647000000001,
+              "t": 244.09679999999958,
+              "r": 417.5407000000001,
+              "b": 252.1886081632648,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 5,
+            "end_row_offset_idx": 6,
+            "start_col_offset_idx": 2,
+            "end_col_offset_idx": 3,
+            "text": "0",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 468.09370000000007,
+              "t": 244.09679999999958,
+              "r": 486.02170000000007,
+              "b": 252.1886081632648,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 5,
+            "end_row_offset_idx": 6,
+            "start_col_offset_idx": 3,
+            "end_col_offset_idx": 4,
+            "text": "277",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          },
+          {
+            "bbox": {
+              "l": 546.7267,
+              "t": 244.09679999999958,
+              "r": 551.4967,
+              "b": 252.1886081632648,
+              "coord_origin": "TOPLEFT"
+            },
+            "row_span": 1,
+            "col_span": 1,
+            "start_row_offset_idx": 5,
+            "end_row_offset_idx": 6,
+            "start_col_offset_idx": 4,
+            "end_col_offset_idx": 5,
+            "text": "-",
+            "column_header": false,
+            "row_header": false,
+            "row_section": false,
+            "fillable": false
+          }
+        ],
+        "num_rows": 6,
+        "num_cols": 5,
+        "orientation": "rot_0",
+        "grid": [
+          [
+            {
+              "bbox": {
+                "l": 42.5197,
+                "t": 120.79680000000008,
+                "r": 74.1394,
+                "b": 128.90855510204085,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Energy",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 329.3497,
+                "t": 120.79680000000008,
+                "r": 348.9427,
+                "b": 128.90855510204085,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Unit",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 388.3897,
+                "t": 120.79680000000008,
+                "r": 417.5407000000001,
+                "b": 128.90855510204085,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "2024\u00b9",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 456.8707,
+                "t": 120.79680000000008,
+                "r": 486.02170000000007,
+                "b": 128.90855510204085,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "2023\u00b2",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 527.8627,
+                "t": 120.79680000000008,
+                "r": 552.9187000000001,
+                "b": 128.90855510204085,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 4,
+              "end_col_offset_idx": 5,
+              "text": "2022",
+              "column_header": true,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 42.5197,
+                "t": 144.26880000000006,
+                "r": 272.2320999999999,
+                "b": 173.9606081632652,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Reduction in energy consumption as a direct consequence of energy-saving and energy-efficiency initiatives",
+              "column_header": false,
+              "row_header": true,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 325.2187,
+                "t": 165.86879999999996,
+                "r": 348.94270000000006,
+                "b": 173.9606081632652,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "MWh",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 384.7447,
+                "t": 165.86879999999996,
+                "r": 417.54970000000003,
+                "b": 173.9606081632652,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "88,261",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 453.2257,
+                "t": 165.86879999999996,
+                "r": 486.0307,
+                "b": 173.9606081632652,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "81,858",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 546.7357000000001,
+                "t": 165.86879999999996,
+                "r": 551.5057,
+                "b": 173.9606081632652,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 4,
+              "end_col_offset_idx": 5,
+              "text": "-",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 48.18970000000007,
+                "t": 184.04879999999991,
+                "r": 92.29150000000008,
+                "b": 192.14060816326514,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Electricity",
+              "column_header": false,
+              "row_header": true,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 325.21870000000007,
+                "t": 185.42579999999987,
+                "r": 348.94270000000006,
+                "b": 193.5176081632651,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "MWh",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 384.7447000000001,
+                "t": 185.42579999999987,
+                "r": 417.5497000000001,
+                "b": 193.5176081632651,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "43,207",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 453.2257000000001,
+                "t": 185.42579999999987,
+                "r": 486.0307000000001,
+                "b": 193.5176081632651,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "34,046",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 546.7357000000001,
+                "t": 185.42579999999987,
+                "r": 551.5057,
+                "b": 193.5176081632651,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 4,
+              "end_col_offset_idx": 5,
+              "text": "-",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 48.18970000000007,
+                "t": 203.60579999999982,
+                "r": 69.31270000000006,
+                "b": 211.69760816326504,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Heat",
+              "column_header": false,
+              "row_header": true,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 325.21870000000007,
+                "t": 204.98279999999977,
+                "r": 348.94270000000006,
+                "b": 213.074608163265,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "MWh",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 384.7447000000001,
+                "t": 204.98279999999977,
+                "r": 417.5497000000001,
+                "b": 213.074608163265,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "18,780",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 453.2257000000001,
+                "t": 204.98279999999977,
+                "r": 486.0307000000001,
+                "b": 213.074608163265,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "13,287",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 546.7357000000001,
+                "t": 204.98279999999977,
+                "r": 551.5057,
+                "b": 213.074608163265,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 4,
+              "end_col_offset_idx": 5,
+              "text": "-",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 48.18970000000007,
+                "t": 223.16279999999972,
+                "r": 99.60310000000008,
+                "b": 231.25460816326495,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 4,
+              "end_row_offset_idx": 5,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Natural gas",
+              "column_header": false,
+              "row_header": true,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 325.21870000000007,
+                "t": 224.53979999999967,
+                "r": 348.94270000000006,
+                "b": 232.6316081632649,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 4,
+              "end_row_offset_idx": 5,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "MWh",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 384.7447000000001,
+                "t": 224.53979999999967,
+                "r": 417.5497000000001,
+                "b": 232.6316081632649,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 4,
+              "end_row_offset_idx": 5,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "26,274",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 453.2257000000001,
+                "t": 224.53979999999967,
+                "r": 486.0307000000001,
+                "b": 232.6316081632649,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 4,
+              "end_row_offset_idx": 5,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "34,248",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 546.7357000000001,
+                "t": 224.53979999999967,
+                "r": 551.5057,
+                "b": 232.6316081632649,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 4,
+              "end_row_offset_idx": 5,
+              "start_col_offset_idx": 4,
+              "end_col_offset_idx": 5,
+              "text": "-",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          [
+            {
+              "bbox": {
+                "l": 48.18970000000007,
+                "t": 242.71979999999962,
+                "r": 60.43870000000007,
+                "b": 250.81160816326485,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 5,
+              "end_row_offset_idx": 6,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Oil",
+              "column_header": false,
+              "row_header": true,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 325.21870000000007,
+                "t": 244.09679999999958,
+                "r": 348.94270000000006,
+                "b": 252.1886081632648,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 5,
+              "end_row_offset_idx": 6,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "MWh",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 411.5647000000001,
+                "t": 244.09679999999958,
+                "r": 417.5407000000001,
+                "b": 252.1886081632648,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 5,
+              "end_row_offset_idx": 6,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "0",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 468.09370000000007,
+                "t": 244.09679999999958,
+                "r": 486.02170000000007,
+                "b": 252.1886081632648,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 5,
+              "end_row_offset_idx": 6,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "277",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 546.7267,
+                "t": 244.09679999999958,
+                "r": 551.4967,
+                "b": 252.1886081632648,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 5,
+              "end_row_offset_idx": 6,
+              "start_col_offset_idx": 4,
+              "end_col_offset_idx": 5,
+              "text": "-",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ]
+        ]
+      },
+      "annotations": []
     }
-    h1, h2, h3, h4, h5, h6 {
-        color: #333;
-        margin-top: 1.5em;
-        margin-bottom: 0.5em;
+  ],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {
+    "1": {
+      "size": {
+        "width": 595.276,
+        "height": 841.89
+      },
+      "page_no": 1
     }
-    h1 {
-        font-size: 2em;
-        border-bottom: 1px solid #eee;
-        padding-bottom: 0.3em;
-    }
-    table {
-        border-collapse: collapse;
-        margin: 1em 0;
-        width: 100%;
-    }
-    th, td {
-        border: 1px solid #ddd;
-        padding: 8px;
-        text-align: left;
-    }
-    th {
-        background-color: #f2f2f2;
-        font-weight: bold;
-    }
-    figure {
-        margin: 1.5em 0;
-        text-align: center;
-    }
-    figcaption {
-        color: #666;
-        font-style: italic;
-        margin-top: 0.5em;
-    }
-    img {
-        max-width: 100%;
-        height: auto;
-    }
-    pre {
-        background-color: #f6f8fa;
-        border-radius: 3px;
-        padding: 1em;
-        overflow: auto;
-    }
-    code {
-        font-family: monospace;
-        background-color: #f6f8fa;
-        padding: 0.2em 0.4em;
-        border-radius: 3px;
-    }
-    pre code {
-        background-color: transparent;
-        padding: 0;
-    }
-    .formula {
-        text-align: center;
-        padding: 0.5em;
-        margin: 1em 0;
-        background-color: #f9f9f9;
-    }
-    .formula-not-decoded {
-        text-align: center;
-        padding: 0.5em;
-        margin: 1em 0;
-        background: repeating-linear-gradient(
-            45deg,
-            #f0f0f0,
-            #f0f0f0 10px,
-            #f9f9f9 10px,
-            #f9f9f9 20px
-        );
-    }
-    .page-break {
-        page-break-after: always;
-        border-top: 1px dashed #ccc;
-        margin: 2em 0;
-    }
-    .key-value-region {
-        background-color: #f9f9f9;
-        padding: 1em;
-        border-radius: 4px;
-        margin: 1em 0;
-    }
-    .key-value-region dt {
-        font-weight: bold;
-    }
-    .key-value-region dd {
-        margin-left: 1em;
-        margin-bottom: 0.5em;
-    }
-    .form-container {
-        border: 1px solid #ddd;
-        padding: 1em;
-        border-radius: 4px;
-        margin: 1em 0;
-    }
-    .form-item {
-        margin-bottom: 0.5em;
-    }
-    .image-classification {
-        font-size: 0.9em;
-        color: #666;
-        margin-top: 0.5em;
-    }
-    details.docling-meta {
-        margin: 0.5em 0;
-        font-size: 0.9em;
-        text-align: left;
-    }
-    figure details.docling-meta {
-        text-align: left;
-    }
-    details.docling-meta > summary {
-        cursor: pointer;
-        color: #555;
-        font-style: italic;
-        padding: 2px 6px;
-    }
-    .docling-meta-field {
-        background-color: #f0f0f0;
-        border-left: 3px solid #ccc;
-        padding: 6px 10px;
-        margin: 4px 0 4px 1em;
-        border-radius: 3px;
-        text-align: left;
-    }
-    .docling-meta-field-label {
-        font-weight: bold;
-        color: #444;
-    }
-    pre.docling-meta-code {
-        background-color: #1e1e1e;
-        color: #d4d4d4;
-        border-radius: 4px;
-        padding: 10px 12px;
-        margin: 6px 0;
-        overflow-x: auto;
-        font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
-        font-size: 0.85em;
-        line-height: 1.45;
-        white-space: pre;
-        tab-size: 4;
-    }
-    pre.docling-meta-code code {
-        background: transparent;
-        border: none;
-        padding: 0;
-        color: inherit;
-        font-family: inherit;
-        font-size: inherit;
-        display: block;
-        white-space: pre;
-    }
-</style>
-</head>
-<body>
-<div class='page'>
-<h2>Key figures</h2>
-<h2>Climate change and energy efficiency</h2>
-<table><tbody><tr><th>Energy</th><th>Unit</th><th>2024¹</th><th>2023²</th><th>2022</th></tr><tr><th>Reduction in energy consumption as a direct consequence of energy-saving and energy-efficiency initiatives</th><td>MWh</td><td>88,261</td><td>81,858</td><td>-</td></tr><tr><th>Electricity</th><td>MWh</td><td>43,207</td><td>34,046</td><td>-</td></tr><tr><th>Heat</th><td>MWh</td><td>18,780</td><td>13,287</td><td>-</td></tr><tr><th>Natural gas</th><td>MWh</td><td>26,274</td><td>34,248</td><td>-</td></tr><tr><th>Oil</th><td>MWh</td><td>0</td><td>277</td><td>-</td></tr></tbody></table>
-</div>
-</body>
-</html>
+  }
+}
