@@ -21,16 +21,6 @@ for collection_name, filename in tables.items():
     print(f"Fájl: {filename}")
     print(f"Hossz: {len(content)} karakter")
 
-result = ollama.embed(
-    model="embeddinggemma", # Model for vectorization
-    input=""
-)
-
-embedding = result["embeddings"][0] # Get the first vector for the test
-
-print(len(embedding)) # If it works it should return 768
-print(embedding[:5]) # Get the first 5 element
-
 chunk_size = 1000 # Number of characters before converting
 overlap = 200 # Number of characters that appears in both chunk
 
