@@ -1,4 +1,7 @@
 import ollama
+import chromadb
+
+chroma_client = chromadb.PersistentClient(path="chroma_db")
 
 # Moved from DBSetup.py
 
