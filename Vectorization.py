@@ -31,3 +31,6 @@ embedding = result["embeddings"][0] # Get the first vector for the test
 print(len(embedding)) # If it works it should return 768
 print() # Empty line
 print(embedding[:5]) # Get the first 5 element
+
+chunk_size = 1000 # Number of characters before converting
+overlap = 50 # Number of characters that appears in both chunk
