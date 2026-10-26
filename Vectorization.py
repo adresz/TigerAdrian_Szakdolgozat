@@ -32,5 +32,15 @@ for collection_name, content in table_contents.items():
     for i in range(0, len(content), chunk_steps):
         chunk = content[i:i + chunk_size] # Slice the chunk startng from i to i + chunk size characters
         chunks.append(chunk)
+    
+    result = ollama.embed(
+        model="embeddinggemma",
+        input = chunks
+    )
+
+    embeddings = result["embeddings"] # Get embeddings from result and store them in variable
+
+    print(f"Generated embeddings: {len(embeddings)}")
+    print(f"Vector dimensions: {len(embeddings[0])}")
 
     print(f"{collection_name}: {len(chunks)} chunks")
