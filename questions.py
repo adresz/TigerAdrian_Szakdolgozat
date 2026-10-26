@@ -10,6 +10,6 @@ result = ollama.embed(
     input = question
 )
 
-question_embedding = result["embeddings"][0]
+question_embedding = result["embeddings"][0]  # Get embeddings from result and store them in variable
 
 print(question_embedding[:5])
