@@ -1,5 +1,26 @@
 import ollama
 
+# Moved from DBSetup.py
+
+tables = {
+    "html_tables": "converted_documents/01.html",
+    "markdown_tables": "converted_documents/01.md",
+    "json_tables": "converted_documents/01.json",
+}
+
+table_contents = {}
+
+for collection_name, filename in tables.items():
+    with open(filename, "r", encoding="utf-8") as f:
+        content = f.read()
+
+    table_contents[collection_name] = content
+
+    print("")
+    print(f"Collection: {collection_name}")
+    print(f"Fájl: {filename}")
+    print(f"Hossz: {len(content)} karakter")
+
 result = ollama.embed(
     model="embeddinggemma", # Model for vectorization
     input="Test alma asd" # Input test for first initialization
