@@ -37,7 +37,7 @@ for collection_name, content in table_contents.items():
         chunks.append(chunk)
     
     result = ollama.embed(
-        model="embeddinggemma",
+        model = "embeddinggemma",
         input = chunks
     )
 
@@ -47,3 +47,8 @@ for collection_name, content in table_contents.items():
     print(f"Vector dimensions: {len(embeddings[0])}")
 
     print(f"{collection_name}: {len(chunks)} chunks")
+
+    collection = chroma_client.get_or_create_collection(
+        name = collection_name,
+        embedding_function = None # None because we use embedinggemma and not the built-in function
+    )
