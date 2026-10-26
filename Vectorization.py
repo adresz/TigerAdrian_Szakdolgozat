@@ -3,9 +3,9 @@ import ollama
 # Moved from DBSetup.py
 
 tables = {
-    "html_tables": "converted_documents/01.html",
-    "markdown_tables": "converted_documents/01.md",
-    "json_tables": "converted_documents/01.json",
+    "html_tables": "converted_documents/NYSE_BABA_2018_150_1.html",
+    "markdown_tables": "converted_documents/NYSE_BABA_2018_150_1.md",
+    "json_tables": "converted_documents/NYSE_BABA_2018_150_1.json",
 }
 
 table_contents = {}
@@ -23,14 +23,24 @@ for collection_name, filename in tables.items():
 
 result = ollama.embed(
     model="embeddinggemma", # Model for vectorization
-    input="Test alma asd" # Input test for first initialization
+    input=""
 )
 
 embedding = result["embeddings"][0] # Get the first vector for the test
 
 print(len(embedding)) # If it works it should return 768
-print() # Empty line
 print(embedding[:5]) # Get the first 5 element
 
 chunk_size = 1000 # Number of characters before converting
-overlap = 50 # Number of characters that appears in both chunk
+overlap = 200 # Number of characters that appears in both chunk
+
+for collection_name, content in table_contents.items():
+    chunks = []
+
+    chunk_steps = chunk_size - overlap # Calculate the needed distance for the overlap
+
+    for i in range(0, len(content), chunk_steps):
+        chunk = content[i:i + chunk_size] # Slice the chunk startng from i to i + chunk size characters
+        chunks.append(chunk)
+
+    print(f"{collection_name}: {len(chunks)} chunks")
