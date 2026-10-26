@@ -52,3 +52,13 @@ for collection_name, content in table_contents.items():
         name = collection_name,
         embedding_function = None # None because we use embedinggemma and not the built-in function
     )
+
+    collection.upsert(
+        ids = [f"NYSE_BABA_2018_150_1_chunk:{i}" for i in range(len(chunks))], # Generating unique ID for every chunk, hardcoded file for test
+        documents = chunks, # Original chunks
+        embeddings = embeddings, # Generated vector
+        metadatas=[
+            {"source": tables[collection_name]} # Source file name
+            for _ in chunks
+        ]
+    )
