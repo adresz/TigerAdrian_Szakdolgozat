@@ -3,7 +3,7 @@ import chromadb
 
 chroma_client = chromadb.PersistentClient(path="chroma_db")
 
-table_type = input("Válassz formátumot (html / json / markdown) ")
+table_type = input("Válassz formátumot (html / json / markdown) ").lower()
 question = input("Tegyél fel egy kérdést: ")
 
 result = ollama.embed(
