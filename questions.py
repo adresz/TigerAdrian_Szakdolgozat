@@ -3,6 +3,7 @@ import chromadb
 
 chroma_client = chromadb.PersistentClient(path="chroma_db")
 
+table_type = input("Válassz formátumot (html / json / markdown) ")
 question = input("Tegyél fel egy kérdést: ")
 
 result = ollama.embed(
@@ -12,8 +13,9 @@ result = ollama.embed(
 
 question_embedding = result["embeddings"][0]  # Get embeddings from result and store them in variable
 
+
 collection = chroma_client.get_collection(
-    name = "markdown_tables", # Forced collection select for now
+    name = f"{table_type}_tables", # Forced collection select for now
     embedding_function = None
 )
 
@@ -22,7 +24,7 @@ result = collection.query(
     n_results = 3 # 3 most relevant chunks
 )
 
-context = .join(result["documents"][0]) # Get the returned datapart from ChromaDB
+context = "\n\n".join(result["documents"][0]) # Get the returned datapart from ChromaDB
 
 response = ollama.chat(
     model = "qwen3:8b",
@@ -38,7 +40,7 @@ response = ollama.chat(
         }
     ],
     options = {
-        "run_predict": 256, # Limit tokens for the answer, decreases answer time and length
+        "num_predict": 256, # Limit tokens for the answer, decreases answer time and length
     }
 )
 
