@@ -22,5 +22,25 @@ result = collection.query(
     n_results = 3 # 3 most relevant chunks
 )
 
-for i, documents in enumerate(result["documents"][0]):
-    print(documents) # print original text 
+context = .join(result["documents"][0]) # Get the returned datapart from ChromaDB
+
+response = ollama.chat(
+    model = "qwen3:8b",
+    think = False, # Set nothinking mode
+    messages=[ # Sent message for the model (system prompt)
+        {
+            "role": "system",
+            "content": "Answer in the question language, only use the provided context, if cant find answer say couldn't find it"
+        },
+        { # Send the context and the question to the model
+            "role": "user",
+            "content": f"Context:\n{context}\n\nQuestion:\n{question}"
+        }
+    ],
+    options = {
+        "run_predict": 256, # Limit tokens for the answer, decreases answer time and length
+    }
+)
+
+print("\nVálasz:")
+print(response["message"]["content"])
