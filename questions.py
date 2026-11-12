@@ -21,10 +21,10 @@ collection = chroma_client.get_collection(
 
 result = collection.query(
     query_embeddings=[question_embedding], # Search the closest result to the question
-    n_results = 3 # 3 most relevant chunks
+    n_results = 1 # most relevant chunks
 )
 
-context = "\n\n".join(result["documents"][0]) # Get the returned datapart from ChromaDB
+context = result["documents"][0][0] # Get the returned datapart from ChromaDB
 
 response = ollama.chat(
     model = "qwen3:8b",
