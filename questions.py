@@ -32,7 +32,7 @@ response = ollama.chat(
     messages=[ # Sent message for the model (system prompt)
         {
             "role": "system",
-            "content": "Answer in the question language, only use the provided context, if cant find answer say couldn't find it"
+            "content": "Answer in the language of the question, only use the provided context, if cant find answer say couldn't find it"
         },
         { # Send the context and the question to the model
             "role": "user",

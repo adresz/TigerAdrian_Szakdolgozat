@@ -1,0 +1,25 @@
+## Python inicializálás
+
+1. lépés py --version/python --version
+2. lépés pip install --upgrade pip
+3. lépés python -m venv .venv    (saját környezet létrehozása)
+4. lépés .\.venv\Scripts\Activate.ps1
+
+
+## ChromaDB inciailizálása
+1. lépés pip install chromadb
+
+
+## Docling inicalizálás
+1. lépés pip install docling
+2. lépés py convert.py
+
+
+## Ollama
+Használt model: qwen3:8b
+1. lépés ollama telepítése a gépre irm https://ollama.com/install.ps1 | iex (powershell)
+2. lépés ollama run qwen3:8b 
+3. lépés ollama pull bge-m3
+
+## Cucc a vektorizációhoz
+1. ollama pull embeddinggemma
