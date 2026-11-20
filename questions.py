@@ -1,45 +1,50 @@
 import ollama
 
-from config import embedding_model, collection, num_predict
+from config import embedding_model, collections, num_predict
 from database import get_collection
 
-result = ollama.embed(
-    model = "embeddinggemma",
-    input = question
-)
+def ask_question(question, table_type, model):
 
-question_embedding = result["embeddings"][0]  # Get embeddings from result and store them in variable
+    result = ollama.embed(
+        model = embedding_model,
+        input = question
+    )
 
+    question_embedding = result["embeddings"][0]
 
-collection = chroma_client.get_collection(
-    name = f"{table_type}_tables", # Forced collection select for now
-    embedding_function = None
-)
+    collection = get_collection(collections[table_type])
 
-result = collection.query(
-    query_embeddings=[question_embedding], # Search the closest result to the question
-    n_results = 1 # most relevant chunks
-)
+    result = collection.query(
+        query_embeddings = [question_embedding],
+        n_results = 1
+    )
 
-context = result["documents"][0][0] # Get the returned datapart from ChromaDB
+    context = result["documents"][0][0]
 
-response = ollama.chat(
-    model = "qwen3:8b",
-    think = False, # Set nothinking mode
-    messages=[ # Sent message for the model (system prompt)
-        {
-            "role": "system",
-            "content": "Answer in the language of the question, only use the provided context, if cant find answer say couldn't find it"
-        },
-        { # Send the context and the question to the model
-            "role": "user",
-            "content": f"Context:\n{context}\n\nQuestion:\n{question}"
+    response = ollama.chat(
+        model = model,
+        think = False,
+        messages = [
+            {
+                "role": "system",
+                "content":
+                    """You are a question answering assistant.
+                    Answer using only the provided context.
+                    Do not use external knowledge, assumptions or guesses.
+                    If the answer can't be found within context clearly state
+                    that it wasnt found there. Pay attention to numerical values
+                    rows and columns. Always answer in the same language as the question.
+                    Keep your answers short and try to go for accurate answer.
+                    """
+                },
+                {
+                    "role": "user",
+                    "content": f"Context: \n{context}\n\nQuestion:\n{question}"
+                }
+        ],
+        options={
+            "num_predict": num_predict
         }
-    ],
-    options = {
-        "num_predict": 256, # Limit tokens for the answer, decreases answer time and length
-    }
-)
+    )
 
-print("\nVálasz:")
-print(response["message"]["content"])
+    return response["message"]["content"]
