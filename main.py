@@ -8,7 +8,7 @@ def main():
     print("------RAG RENDSZER------")
 
     print("\n1. lépés Dokumentumok konvertálása")
-    convert_documents
+    convert_documents()
 
     print("\n2. lépés Adatbázis inicializálása")
     initialize_database()
@@ -24,8 +24,8 @@ def main():
     print("\n4. Tesztelés előkészítve")
 
 
-    
-     
+
+
 if __name__ == "__main__":
     main()
     
