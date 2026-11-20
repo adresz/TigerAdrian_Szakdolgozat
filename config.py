@@ -1,3 +1,7 @@
+from pathlib import Path
+
+BASE_DIR = Path(__file__).parent
+
 input_folder = BASE_DIR / "input_documents"
 output_folder = BASE_DIR / "converted_documents"
 chroma_path = BASE_DIR / "chroma_db"
