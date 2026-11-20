@@ -1,6 +1,6 @@
 import ollama
 
-from config import embedding_model, collections, num_predict
+from config import embedding_model, collections, num_predict, temperature, top_k, top_p, seed, num_ctx
 from database import get_collection
 
 def ask_question(question, table_type, model, document):
@@ -26,7 +26,6 @@ def ask_question(question, table_type, model, document):
     result = collection.query(
         query_embeddings = [question_embedding],
         n_results = 1,
-        where = {"source": source_file}
     )
 
     context = result["documents"][0][0]
@@ -53,7 +52,12 @@ def ask_question(question, table_type, model, document):
                 }
         ],
         options={
-            "num_predict": num_predict
+            "num_predict": num_predict,
+            "temperature": temperature,
+            "top_k": top_k,
+            "top_p": top_p,
+            "seed": seed,
+            "num_ctx": num_ctx,
         }
     )
 
