@@ -1,0 +1,18 @@
+input_folder = BASE_DIR / "input_documents"
+output_folder = BASE_DIR / "converted_documents"
+chroma_path = BASE_DIR / "chroma_db"
+
+embedding_model = "embeddinggemma"
+
+llm_models = {
+    "qwen": "qwen3:8b",
+    "llama": "llama3.1:8b",
+}
+
+default_llm = llm_models["qwen"]
+
+collections = {
+    "html": "html_tables",
+    "markdown": "markdown_tables",
+    "json": "json_tables"
+}
