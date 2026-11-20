@@ -19,6 +19,7 @@ collections = {
     "html": "html_tables",
     "markdown": "markdown_tables",
     "json": "json_tables"
+    "pdf": "pdf_tables"
 }
 
 questions_per_language = 10
