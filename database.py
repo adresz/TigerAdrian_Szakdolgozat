@@ -13,6 +13,7 @@ def initialize_database():
         collection = chroma_client.get_or_create_collection(
             name = collection_name,
             embedding_function = None,
+            configuration = {"hnsw": {"space": "cosine"}},
         )
 
 def get_collection(collection_name):
@@ -20,4 +21,5 @@ def get_collection(collection_name):
     return chroma_client.get_or_create_collection(
         name = collection_name,
         embedding_function = None,
+        configuration = {"hnsw": {"space": "cosine"}},
     )
