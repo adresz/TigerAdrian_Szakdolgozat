@@ -28,13 +28,13 @@ def convert_documents():
             with open(markdown_path, "w", encoding="utf-8") as f:
                 f.write(result.document.export_to_markdown())
 
+            tables = []
+            for table in result.document.tables:
+                df = table.export_to_dataframe(doc=result.document)
+                tables.append(df.to_dict(orient="records"))
+
             with open(json_path, "w", encoding="utf-8") as f:
-                json.dump(
-                    result.document.export_to_dict(), # Converting to python dictionary
-                    f,
-                    ensure_ascii=False, # Disable forcing ascii
-                    indent=2,
-                )
+                json.dump(tables, f, ensure_ascii=False)
             
             # copy pdf
             with open(filename, "rb") as source:
