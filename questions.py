@@ -1,10 +1,7 @@
 import ollama
-import chromadb
 
-chroma_client = chromadb.PersistentClient(path="chroma_db")
-
-table_type = input("Válassz formátumot (html / json / markdown) ").lower()
-question = input("Tegyél fel egy kérdést: ")
+from config import embedding_model, collection, num_predict
+from database import get_collection
 
 result = ollama.embed(
     model = "embeddinggemma",
