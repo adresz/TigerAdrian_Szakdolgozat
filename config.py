@@ -16,3 +16,8 @@ collections = {
     "markdown": "markdown_tables",
     "json": "json_tables"
 }
+
+questions_per_language = 10
+language = ["hu", "en"]
+
+num_predict = 256 # max token number
