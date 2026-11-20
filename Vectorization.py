@@ -1,10 +1,9 @@
 import ollama
-from docling.document_converter import DocumentConverter
 from config import output_folder, embedding_model, collections
 from database import get_collection
+import fitz
 
 def vectorize_documents():
-    converter = DocumentConverter()
 
     file_types = {
         ".pdf": "pdf",
@@ -23,15 +22,16 @@ def vectorize_documents():
 
         try:
             if file_type == "pdf":
-                result = converter.convert(str(filename))
-                content = result.document.export_to_markdown()
+                with fitz.open(filename) as pdf:
+                    content = "\n".join(page.get_text() for page in pdf)
             else:
                 with open(filename, "r", encoding = "utf-8") as f:
                     content = f.read()
             
             result = ollama.embed(
                 model = embedding_model,
-                input = content
+                input = content,
+                truncate = False
             )
 
             embedding = result["embeddings"][0]
@@ -47,5 +47,5 @@ def vectorize_documents():
                 ]
             )
 
-        except:
-            print("hiba") 
+        except Exception as e:
+            print(f"Hiba a(z) {filename.name} indexelésekor: {e}")
