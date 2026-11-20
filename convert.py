@@ -3,7 +3,7 @@ from docling.document_converter import DocumentConverter
 
 from config import input_folder, output_folder
 
-def converted_documents():
+def convert_documents():
     
     converter = DocumentConverter()
 
