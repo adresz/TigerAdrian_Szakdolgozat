@@ -3,6 +3,7 @@ from convert import convert_documents
 from vectorization import vectorize_documents
 from questions import ask_question
 from test_questions import questions
+from config import llm_models, collections
 
 def main():
     print("------RAG RENDSZER------")
@@ -22,6 +23,28 @@ def main():
     ]
 
     print("\n4. Tesztelés előkészítve")
+
+    table_types = list(collections.keys())
+
+    for model in models:
+        for document, languages in questions.items():
+            for language, question_list in languages.items():
+                for table_type in table_types:
+
+                    print(f"\nFormátum: {table_type}")
+                    print(f"Dokumentum: {document}")
+                    print(f"Nyelv: {language}")
+
+                    for question in question_list:
+                        answer = ask_question(
+                            question=question,
+                            document = document,
+                            table_type=table_type,
+                            model=model
+                        )
+
+                        print(f"\nKérdés: {question}")
+                        print(f"Válasz: {answer}")
 
 
 
