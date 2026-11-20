@@ -1,5 +1,5 @@
 from database import initialize_database
-from convert import converted_documents
+from convert import convert_documents
 from vectorization import vectorize_documents
 from questions import ask_question
 
