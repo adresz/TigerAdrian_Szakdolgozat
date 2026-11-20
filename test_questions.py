@@ -1,5 +1,5 @@
 questions = {
-    "document1": {
+    "NYSE_BABA_2018_150_1": {
         "hu": [
             "Mennyi volt a vállalat bevétele 2018-ban?",
             "Mennyi volt a működési eredmény 2018-ban?",
