@@ -22,6 +22,12 @@ collections = {
     "pdf": "pdf_tables"
 }
 
+temperature = 0
+top_k = 40
+top_p = 0.9
+seed = 42
+num_ctx = 8192
+
 questions_per_language = 10
 language = ["hu", "en"]
 
