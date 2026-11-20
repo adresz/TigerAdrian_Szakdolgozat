@@ -3,6 +3,8 @@ from docling.document_converter import DocumentConverter
 
 from config import input_folder, output_folder
 
+output_folder.mkdir(parents=True, exist_ok=True)
+
 def convert_documents():
     
     converter = DocumentConverter()
@@ -33,5 +35,11 @@ def convert_documents():
                     ensure_ascii=False, # Disable forcing ascii
                     indent=2,
                 )
+            
+            # copy pdf
+            with open(filename, "rb") as source:
+                with open(output_folder / filename.name, "wb") as destination:
+                    destination.write(source.read())
+
         except:
             print("hiba")
