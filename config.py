@@ -18,7 +18,7 @@ default_llm = llm_models["qwen"]
 collections = {
     "html": "html_tables",
     "markdown": "markdown_tables",
-    "json": "json_tables"
+    "json": "json_tables",
     "pdf": "pdf_tables"
 }
 
