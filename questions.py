@@ -3,7 +3,16 @@ import ollama
 from config import embedding_model, collections, num_predict
 from database import get_collection
 
-def ask_question(question, table_type, model):
+def ask_question(question, table_type, model, document):
+
+    extensions = {
+        "html": ".html",
+        "markdown": ".md",
+        "json": ".json",
+        "pdf": ".pdf"
+    }
+
+    source_file = f"{document}{extensions[table_type]}"
 
     result = ollama.embed(
         model = embedding_model,
@@ -16,7 +25,8 @@ def ask_question(question, table_type, model):
 
     result = collection.query(
         query_embeddings = [question_embedding],
-        n_results = 1
+        n_results = 1,
+        where = {"source": source_file}
     )
 
     context = result["documents"][0][0]
