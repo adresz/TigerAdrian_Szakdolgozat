@@ -41,5 +41,5 @@ def convert_documents():
                 with open(output_folder / filename.name, "wb") as destination:
                     destination.write(source.read())
 
-        except:
-            print("hiba")
+        except Exception as e:
+            print(f"Hiba a(z) {filename.name} konvertálásakor: {e}")
