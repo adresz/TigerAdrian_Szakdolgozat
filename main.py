@@ -2,7 +2,7 @@ from database import initialize_database
 from convert import convert_documents
 from vectorization import vectorize_documents
 from questions import ask_question
-
+from test_questions import questions
 
 def main():
     print("------RAG RENDSZER------")
@@ -24,6 +24,8 @@ def main():
     print("\n4. Tesztelés előkészítve")
 
 
+    
+     
 if __name__ == "__main__":
     main()
     
