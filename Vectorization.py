@@ -1,48 +1,51 @@
 import ollama
-import chromadb
+from docling.document_converter import DocumentConverter
+from config import output_folder, embedding_model, collections
+from database import get_collection
 
-chroma_client = chromadb.PersistentClient(path="chroma_db")
+def vectorize_documents():
+    converter = DocumentConverter()
 
-# Moved from DBSetup.py
+    file_types = {
+        ".pdf": "pdf",
+        ".html": "html",
+        ".md": "markdown",
+        ".json": "json",
+    }
 
-tables = {
-    "html_tables": "converted_documents/NYSE_BABA_2018_150_1.html",
-    "markdown_tables": "converted_documents/NYSE_BABA_2018_150_1.md",
-    "json_tables": "converted_documents/NYSE_BABA_2018_150_1.json",
-}
+    for filename in sorted(output_folder.iterdir()):
+        file_type = file_types.get(filename.suffix.lower())
 
-table_contents = {}
+        if file_type is None:
+            continue
 
-for collection_name, filename in tables.items():
-    with open(filename, "r", encoding="utf-8") as f:
-        content = f.read()
+        collection_name = collections[file_type]
 
-    table_contents[collection_name] = content
+        try:
+            if file_type == "pdf":
+                result = converter.convert(str(filename))
+                content = result.document.export_to_markdown()
+            else:
+                with open(filename, "r", encoding = "utf-8") as f:
+                    content = f.read()
+            
+            result = ollama.embed(
+                model = embedding_model,
+                input = content
+            )
 
-    print("")
-    print(f"Collection: {collection_name}")
-    print(f"Fájl: {filename}")
-    print(f"Hossz: {len(content)} karakter")
+            embedding = result["embeddings"][0]
 
-for collection_name, content in table_contents.items():
-    
-    result = ollama.embed(
-        model = "embeddinggemma",
-        input = content
-    )
+            collection = get_collection(collection_name)
+            
+            collection.upsert(
+                ids = [filename.stem],
+                documents = [content],
+                embeddings = [embedding],
+                metadatas = [
+                    {"source": filename.name}
+                ]
+            )
 
-    embedding = result["embeddings"][0] # Get embeddings from result and store them in variable
-
-    collection = chroma_client.get_or_create_collection(
-        name = collection_name,
-        embedding_function = None # None because we use embedinggemma and not the built-in function
-    )
-
-    collection.upsert(
-        ids = [f"NYSE_BABA_2018_150_1"], # Generating unique ID for every chunk, hardcoded file for test
-        documents = [content],
-        embeddings = [embedding], # Generated vector
-        metadatas=[
-            {"source": tables[collection_name]} # Source file name
-        ]
-    )
+        except:
+            print("hiba") 
