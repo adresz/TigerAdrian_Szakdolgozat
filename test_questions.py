@@ -1,12 +1,136 @@
 questions = {
     "NASDAQ_AMD_2024 57": {
         "hu": [
-            "Mennyi volt a vállalat bevétele 2018-ban?",
-            "Mennyi volt a működési eredmény 2018-ban?",
+            "Mennyi volt a nettó eredmény 2024-ben?",
+            "Mennyi volt a teljes átfogó eredmény 2023-ban?",
+            "Mennyi volt a cash flow fedezeti ügyletek nem realizált nyereségének (veszteségének) nettó változása 2022-ben?",
+            "Melyik napon ért véget a legutóbbi vizsgált időszak?",
+            "Mely években volt negatív a cash flow fedezeti ügyletek nem realizált nyereségének (veszteségének) nettó változása?",
+            "Mennyivel nőtt a nettó eredmény 2023-ról 2024-re?",
+            "Melyik évben volt a legalacsonyabb a teljes átfogó eredmény?",
+            "Mekkora a különbség a nettó eredmény és a teljes átfogó eredmény között 2024-ben?",
+            "Mennyi volt a teljes átfogó eredmény összege 2024-ben és 2022-ben együtt?",
+            "Melyik évben volt a legnagyobb pozitív a cash flow fedezeti ügyletek nem realizált nyereségének (veszteségének) nettó változása?",
         ],
         "en": [
-            "What was the company's revenue in 2018?",
-            "What was the operating income in 2018?",
+            "What was the net income in 2024?",
+            "What was the total comprehensive income in 2023?",
+            "What was the net change in unrealized gains (losses) on cash flow hedges in 2022?",
+            "On which date did the most recent period end?",
+            "In which years was the net change in unrealized gains (losses) on cash flow hedges negative?",
+            "By how much did net income increase from 2023 to 2024?",
+            "In which year was the total comprehensive income the lowest?",
+            "What is the difference between net income and total comprehensive income in 2024?",
+            "What was the sum of total comprehensive income in 2024 and 2022?",
+            "In which year was the net change in unrealized gains (losses) on cash flow hedges the largest positive value?",
         ]
-    }
+    },
+
+    "NASDAQ_AMD_2024 61": {
+        "hu": [
+            "Mennyi kamatot fizetett a vállalat 2024-ben?",
+            "Mennyi jövedelemadót fizetett a vállalat (a visszatérítéssel csökkentve) 2023-ban?",
+            "Mennyi volt a pénz és pénzeszköz-egyenértékesek értéke 2022-ben?",
+            "Mennyi volt az Xilinx felvásárláshoz kapcsolódó törzsrészvény- és sajátrészvény-kibocsátás értéke 2022-ben?",
+            "Mennyi volt a korlátozott pénzeszköz értéke 2024-ben?",
+            "Mennyi volt a pénz, pénzeszköz-egyenértékesek és korlátozott pénzeszközök összesen 2024-ben?",
+            "Mely években nem volt törzsrészvény-kibocsátás az Xilinx felvásárlás miatt?",
+            "Mennyi volt a kifizetett kamat és jövedelemadó összege együtt 2024-ben?",
+            "Mennyivel kevesebb műveleti lízing használatijog-eszközt szereztek 2024-ben, mint 2023-ban?",
+            "Mennyi volt 2022-ben az Xilinx felvásárláshoz kapcsolódó két nem pénzbeli tétel összege együtt?",
+        ],
+        "en": [
+            "How much interest did the company pay in 2024?",
+            "How much income tax, net of refund, did the company pay in 2023?",
+            "What was the amount of cash and cash equivalents in 2022?",
+            "What was the value of common stock and treasury stock issued for the acquisition of Xilinx in 2022?",
+            "What was the restricted cash in 2024?",
+            "What was the total of cash, cash equivalents, and restricted cash in 2024?",
+            "In which years was there no common stock issuance for the acquisition of Xilinx?",
+            "What was the combined amount of interest and income taxes paid in 2024?",
+            "How much less operating lease right-of-use assets were acquired in 2024 than in 2023?",
+            "What was the combined value of the two Xilinx acquisition related non-cash items in 2022?",
+        ]
+    },
+
+    "NASDAQ_META_2024 88": {
+        "hu": [
+            "Mennyi volt a vállalat bevétele 2024-ben?",
+            "Mennyi volt a nettó eredmény 2023-ban?",
+            "Mennyi volt a hígított egy részvényre jutó eredmény 2022-ben?",
+            "Mennyi volt a kutatási és fejlesztési költség 2024-ben?",
+            "Mennyi volt a működési eredmény 2022-ben?",
+            "Mennyi volt a nyereségadó 2023-ban?",
+            "Mennyivel nőtt a nettó eredmény 2023-ról 2024-re?",
+            "Mennyivel nőtt a bevétel 2023-ról 2024-re?",
+            "Melyik költségtétel volt a legnagyobb 2022-ben?",
+            "Melyik évben volt negatív a kamat és egyéb bevétel (ráfordítás), és mennyi volt az értéke?",
+        ],
+        "en": [
+            "What was the company's revenue in 2024?",
+            "What was the net income in 2023?",
+            "What was the diluted earnings per share in 2022?",
+            "What was the research and development expense in 2024?",
+            "What was the income from operations in 2022?",
+            "What was the provision for income taxes in 2023?",
+            "By how much did net income increase from 2023 to 2024?",
+            "By how much did revenue increase from 2023 to 2024?",
+            "Which cost item was the largest in 2022?",
+            "In which year was interest and other income (expense), net negative, and what was its value?",
+        ]
+    },
+
+    "NASDAQ_AMZN_2024 52": {
+        "hu": [
+            "Mennyi volt a részvényesek saját tőkéje összesen 2024. december 31-én?",
+            "Mennyi volt a nettó eredmény 2023-ban?",
+            "Hány részvény volt forgalomban 2022. január 1-jén?",
+            "Mennyi volt a visszavásárolt részvények értéke (Treasury Stock) 2022. december 31-én?",
+            "Hány részvényt vásároltak vissza 2022-ben?",
+            "Mennyi volt az egyéb átfogó eredmény halmozott értéke 2023. december 31-én?",
+            "Mennyivel nőtt a kifizetett többlettőke (Additional Paid-In Capital) 2023-ról 2024-re?",
+            "Mennyivel nőtt a részvényesek saját tőkéje összesen 2022. december 31. és 2023. december 31. között?",
+            "Melyik évben volt negatív az egyéb átfogó eredmény?",
+            "Mennyivel nőtt az eredménytartalék (Retained Earnings) 2023. december 31. és 2024. december 31. között?",
+        ],
+        "en": [
+            "What was the total stockholders' equity as of December 31, 2024?",
+            "What was the net income in 2023?",
+            "How many shares of common stock were outstanding on January 1, 2022?",
+            "What was the treasury stock as of December 31, 2022?",
+            "How many shares were repurchased in 2022?",
+            "What was the accumulated other comprehensive income (loss) as of December 31, 2023?",
+            "By how much did additional paid-in capital increase from 2023 to 2024?",
+            "By how much did total stockholders' equity increase between December 31, 2022 and December 31, 2023?",
+            "In which year was other comprehensive income (loss) negative?",
+            "By how much did retained earnings increase between December 31, 2023 and December 31, 2024?",
+        ]
+    },
+
+    "NASDAQ_META_2024 90": {
+        "hu": [
+            "Mennyi volt a részvényesek saját tőkéje összesen 2024. december 31-én?",
+            "Mennyi volt a nettó eredmény 2023-ban?",
+            "Mennyi volt az eredménytartalék csökkenése a részvény-visszavásárlás miatt 2022-ben?",
+            "Mennyi volt a kifizetett többlettőke (Additional Paid-In Capital) 2023. december 31-én?",
+            "Mennyi osztalékot jelentettek be 2024-ben, és mennyi volt az egy részvényre jutó összeg?",
+            "Mennyi volt a részvényalapú juttatások hatása a kifizetett többlettőkére 2024-ben?",
+            "Mennyi volt az egyéb átfogó eredmény halmozott értéke 2022. december 31-én?",
+            "Hány részvény volt forgalomban 2024. december 31-én?",
+            "Mennyivel nőtt a részvényesek saját tőkéje összesen 2023. december 31. és 2024. december 31. között?",
+            "Összesen hány részvényt vásároltak vissza 2022 és 2024 között?",
+        ],
+        "en": [
+            "What was the total stockholders' equity as of December 31, 2024?",
+            "What was the net income in 2023?",
+            "What was the decrease in retained earnings due to share repurchases in 2022?",
+            "What was the additional paid-in capital as of December 31, 2023?",
+            "How much in dividends was declared in 2024, and what was the amount per share?",
+            "What was the effect of share-based compensation on additional paid-in capital in 2024?",
+            "What was the accumulated other comprehensive income (loss) as of December 31, 2022?",
+            "How many shares were outstanding as of December 31, 2024?",
+            "By how much did total stockholders' equity increase between December 31, 2023 and December 31, 2024?",
+            "How many shares were repurchased in total between 2022 and 2024?",
+        ]
+    },
 }
