@@ -49,6 +49,20 @@ def main():
                         print(f"\nKérdés: {question}")
                         print(f"Válasz: {answer}")
 
+                        save_result(result_file, {
+                            "modell": model,
+                            "dokumentum": document,
+                            "nyelv": language,
+                            "formátum": table_type,
+                            "sorszám": index + 1,
+                            "kérdés": question,
+                            "elvárt válasz": expected_answers[document][index],
+                            "kapott válasz": answer.strip(),
+                            "visszakeresett dokumentum": retrieved_id,
+                            "visszakeresés sikeres?": "igen" if retrieved_id == document else "nem",
+                            "helyesség": "",
+                        })
+
 
 
 
