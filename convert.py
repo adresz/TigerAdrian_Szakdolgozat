@@ -1,5 +1,6 @@
 import json
 from docling.document_converter import DocumentConverter
+import re
 
 from config import input_folder, output_folder
 
@@ -22,6 +23,9 @@ def convert_documents():
             markdown_path = output_folder / f"{name}.md"
             json_path = output_folder / f"{name}.json"
 
+            html = result.document.export_to_html()
+            html = re.sub(r"<head>.*?</head>", "", html, flags=re.S)
+
             with open(html_path, "w", encoding="utf-8") as f:
                 f.write(result.document.export_to_html())
 
@@ -34,7 +38,7 @@ def convert_documents():
                 tables.append(df.to_dict(orient="records"))
 
             with open(json_path, "w", encoding="utf-8") as f:
-                json.dump(tables, f, ensure_ascii=False)
+                json.dump(tables, f, ensure_ascii=False, separators=(",",":"))
             
             # copy pdf
             with open(filename, "rb") as source:
