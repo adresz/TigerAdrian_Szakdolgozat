@@ -4,6 +4,8 @@ from vectorization import vectorize_documents
 from questions import ask_question
 from test_questions import questions
 from config import llm_models, collections
+from results import create_file, save_result
+from expected_answers import expected_answers
 
 def main():
     print("------RAG RENDSZER------")
