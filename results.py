@@ -18,3 +18,7 @@ def create_file():
         csv.DictWriter(f, fieldnames=FIELDS, delimiter=";").writeheader()
 
     return path
+
+def save_result(path, row):
+    with open(path, "a", newline="", encoding="utf-8-sig") as f:
+        csv.DictWriter(f, fieldnames=FIELDS, delimiter=";").writerow(row)
