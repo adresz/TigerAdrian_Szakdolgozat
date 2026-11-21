@@ -8,3 +8,7 @@ FIELDS = [
     "kérdés", "elvárt válasz", "kapott válasz",
     "visszakeresett dokumentum", "visszakeresés eredménye", "helyesség",
 ]
+
+def create_file():
+    folder = BASE_DIR / "results"
+    folder.mkdir(exist_ok=True)
