@@ -1,5 +1,5 @@
 questions = {
-    "NYSE_BABA_2018_150_1": {
+    "NASDAQ_AMD_2024 57": {
         "hu": [
             "Mennyi volt a vállalat bevétele 2018-ban?",
             "Mennyi volt a működési eredmény 2018-ban?",
