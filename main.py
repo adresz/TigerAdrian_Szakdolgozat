@@ -27,6 +27,7 @@ def main():
     print("\n4. Tesztelés előkészítve")
 
     table_types = list(collections.keys())
+    result_file = create_file()
 
     for model in models:
         for document, languages in questions.items():
@@ -37,8 +38,8 @@ def main():
                     print(f"Dokumentum: {document}")
                     print(f"Nyelv: {language}")
 
-                    for question in question_list:
-                        answer = ask_question(
+                    for index, question in enumerate(question_list):
+                        answer, retrieved_id = ask_question(
                             question=question,
                             document = document,
                             table_type=table_type,
