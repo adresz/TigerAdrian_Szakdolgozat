@@ -29,6 +29,7 @@ def ask_question(question, table_type, model, document):
     )
 
     context = result["documents"][0][0]
+    retrieved_id = result["ids"][0][0]
 
     response = ollama.chat(
         model = model,
@@ -61,4 +62,4 @@ def ask_question(question, table_type, model, document):
         }
     )
 
-    return response["message"]["content"]
+    return response["message"]["content"], retrieved_id
