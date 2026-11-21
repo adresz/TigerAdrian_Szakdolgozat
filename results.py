@@ -12,3 +12,9 @@ FIELDS = [
 def create_file():
     folder = BASE_DIR / "results"
     folder.mkdir(exist_ok=True)
+    path = folder / f"results_{datetime.now()}.csv"
+
+    with open(path, "w", newline="", encoding="utf-8-sig") as f:
+        csv.DictWriter(f, fieldnames=FIELDS, delimiter=";").writeheader()
+
+    return path
