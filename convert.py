@@ -27,7 +27,7 @@ def convert_documents():
             html = re.sub(r"<head>.*?</head>", "", html, flags=re.S)
 
             with open(html_path, "w", encoding="utf-8") as f:
-                f.write(result.document.export_to_html())
+                f.write(html)
 
             with open(markdown_path, "w", encoding="utf-8") as f:
                 f.write(result.document.export_to_markdown())
