@@ -28,9 +28,12 @@ def vectorize_documents():
                 with open(filename, "r", encoding = "utf-8") as f:
                     content = f.read()
             
+            company_names = {"AMD": "AMD", "META": "Meta", "AMZN": "Amazon"}
+            company = company_names[filename.stem.split("_")[1]]
+
             result = ollama.embed(
                 model = embedding_model,
-                input = content,
+                input = f"title: {company} | text: {content}",
                 truncate = False
             )
 
