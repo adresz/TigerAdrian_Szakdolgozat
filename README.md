@@ -11,9 +11,9 @@ A rendszer a PDF-dokumentumokat a Docling segítségével dolgozza fel, majd az 
 A program futtatásához az alábbiak szükségesek:
 
 - Windows 11
-- Python 3.13 vagy kompatibilis verzió
+- Python 3.13
 - Git
-- Ollama
+- Ollama alkalmazás
 - A projekt Python-függőségei
 - Az alábbi Ollama-modellek:
   - `embeddinggemma`
@@ -49,6 +49,8 @@ Aktiváljuk a virtuális környezetet:
 ```powershell
 .\.venv\Scripts\Activate.ps1
 ```
+
+A sikeres aktiválást a terminál elején megjelenő `(.venv)` jelzi.
 
 A szükséges Python-függőségek telepítése:
 
@@ -92,14 +94,9 @@ A feldolgozandó PDF-fájlokat az `input_documents` mappába kell helyezni.
 
 A dokumentumok elnevezésénél célszerű egyértelmű, azonosítható fájlneveket alkalmazni.
 
-A program a bemeneti dokumentumokból előállítja a szükséges formátumokat:
+A program az eredeti PDF-dokumentumokat megőrzi, és a Docling segítségével HTML, Markdown és JSON formátumokra alakítja át őket.
 
-- PDF
-- HTML
-- Markdown
-- JSON
-
-Az átalakított dokumentumok a `converted_documents` mappába kerülnek.
+Az átalakított és másolt dokumentumok a `converted_documents` mappába kerülnek.
 
 ## 7. A program futtatása
 
@@ -119,9 +116,40 @@ A program végrehajtja a feldolgozási és tesztelési folyamatot:
 6. A tesztkérdések lefuttatása a kiválasztott formátumokkal és nyelvi modellekkel.
 7. Az eredmények mentése CSV-fájlba.
 
+### Nyelvi modellek kiválasztása
+
+A futtatandó modelleket a `main.py` fájlban lehet kiválasztani.
+
+Alapértelmezésben a jelenlegi program a Llama 3.1 8B modellt használja:
+
+```python
+models = [
+    # llm_models["qwen"],
+    llm_models["llama"],
+]
+```
+
+Mindkét modell futtatásához a listát az alábbi módon kell módosítani:
+
+```python
+models = [
+    llm_models["qwen"],
+    llm_models["llama"],
+]
+```
+
 ## 8. Az eredmények
 
-A tesztelés eredményei CSV-formátumban kerülnek mentésre. A fájl többek között az alábbi adatokat tartalmazza:
+A tesztelés eredményei CSV-formátumban kerülnek mentésre a `results` mappába.
+
+A fájl neve az indítás időpontját is tartalmazza, például:
+
+```text
+results/
+└── results_YYYYMMDD_HHMMSS.csv
+```
+
+A fájl többek között az alábbi adatokat tartalmazza:
 
 - A használt nyelvi modell.
 - A vizsgált dokumentum azonosítója.
@@ -132,6 +160,7 @@ A tesztelés eredményei CSV-formátumban kerülnek mentésre. A fájl többek k
 - A generált válasz.
 - A visszakeresett dokumentum azonosítója.
 - A visszakeresés sikeressége.
+- A válasz helyességének értékelésére szolgáló mező.
 
 Az eredményfájl Microsoft Excellel vagy más táblázatkezelő programmal is megnyitható.
 
